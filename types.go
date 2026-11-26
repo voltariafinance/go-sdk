@@ -380,17 +380,19 @@ func (c *ClientLimitResponse) String() string {
 }
 
 var (
-	clientResponseFieldID            = big.NewInt(1 << 0)
-	clientResponseFieldCreatedAt     = big.NewInt(1 << 1)
-	clientResponseFieldUpdatedAt     = big.NewInt(1 << 2)
-	clientResponseFieldCorrelationID = big.NewInt(1 << 3)
-	clientResponseFieldName          = big.NewInt(1 << 4)
-	clientResponseFieldType          = big.NewInt(1 << 5)
-	clientResponseFieldJurisdiction  = big.NewInt(1 << 6)
-	clientResponseFieldCompanyNumber = big.NewInt(1 << 7)
-	clientResponseFieldStatus        = big.NewInt(1 << 8)
-	clientResponseFieldLimits        = big.NewInt(1 << 9)
-	clientResponseFieldData          = big.NewInt(1 << 10)
+	clientResponseFieldID                   = big.NewInt(1 << 0)
+	clientResponseFieldCreatedAt            = big.NewInt(1 << 1)
+	clientResponseFieldUpdatedAt            = big.NewInt(1 << 2)
+	clientResponseFieldCorrelationID        = big.NewInt(1 << 3)
+	clientResponseFieldName                 = big.NewInt(1 << 4)
+	clientResponseFieldType                 = big.NewInt(1 << 5)
+	clientResponseFieldJurisdiction         = big.NewInt(1 << 6)
+	clientResponseFieldCompanyNumber        = big.NewInt(1 << 7)
+	clientResponseFieldStatus               = big.NewInt(1 << 8)
+	clientResponseFieldLimits               = big.NewInt(1 << 9)
+	clientResponseFieldData                 = big.NewInt(1 << 10)
+	clientResponseFieldHasClientPortal      = big.NewInt(1 << 11)
+	clientResponseFieldOnboardingLinksCount = big.NewInt(1 << 12)
 )
 
 type ClientResponse struct {
@@ -416,6 +418,10 @@ type ClientResponse struct {
 	Limits []*ClientLimitResponse `json:"limits,omitempty" url:"limits,omitempty"`
 	// Additional data associated with the client
 	Data map[string]any `json:"data,omitempty" url:"data,omitempty"`
+	// Whether this client's partner has a configured client portal
+	HasClientPortal *bool `json:"has_client_portal,omitempty" url:"has_client_portal,omitempty"`
+	// Total number of onboarding links created for this client
+	OnboardingLinksCount *int `json:"onboarding_links_count,omitempty" url:"onboarding_links_count,omitempty"`
 
 	// Private bitmask of fields set to an explicit value and therefore not to be omitted
 	explicitFields *big.Int `json:"-" url:"-"`
@@ -499,6 +505,20 @@ func (c *ClientResponse) GetData() map[string]any {
 		return nil
 	}
 	return c.Data
+}
+
+func (c *ClientResponse) GetHasClientPortal() *bool {
+	if c == nil {
+		return nil
+	}
+	return c.HasClientPortal
+}
+
+func (c *ClientResponse) GetOnboardingLinksCount() *int {
+	if c == nil {
+		return nil
+	}
+	return c.OnboardingLinksCount
 }
 
 func (c *ClientResponse) GetExtraProperties() map[string]interface{} {
@@ -590,6 +610,20 @@ func (c *ClientResponse) SetLimits(limits []*ClientLimitResponse) {
 func (c *ClientResponse) SetData(data map[string]any) {
 	c.Data = data
 	c.require(clientResponseFieldData)
+}
+
+// SetHasClientPortal sets the HasClientPortal field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *ClientResponse) SetHasClientPortal(hasClientPortal *bool) {
+	c.HasClientPortal = hasClientPortal
+	c.require(clientResponseFieldHasClientPortal)
+}
+
+// SetOnboardingLinksCount sets the OnboardingLinksCount field and marks it as non-optional;
+// this prevents an empty or null value for this field from being omitted during serialization.
+func (c *ClientResponse) SetOnboardingLinksCount(onboardingLinksCount *int) {
+	c.OnboardingLinksCount = onboardingLinksCount
+	c.require(clientResponseFieldOnboardingLinksCount)
 }
 
 func (c *ClientResponse) UnmarshalJSON(data []byte) error {
@@ -3634,6 +3668,7 @@ const (
 	WebhookEventTypeEnumClientLimitUpdated    WebhookEventTypeEnum = "client.limit.updated"
 	WebhookEventTypeEnumPartnerLimitUpdated   WebhookEventTypeEnum = "partner.limit.updated"
 	WebhookEventTypeEnumBankConnectionUpdated WebhookEventTypeEnum = "bank_connection.updated"
+	WebhookEventTypeEnumBankInsightsUpdated   WebhookEventTypeEnum = "bank_insights.updated"
 )
 
 func NewWebhookEventTypeEnumFromString(s string) (WebhookEventTypeEnum, error) {
@@ -3650,6 +3685,8 @@ func NewWebhookEventTypeEnumFromString(s string) (WebhookEventTypeEnum, error) {
 		return WebhookEventTypeEnumPartnerLimitUpdated, nil
 	case "bank_connection.updated":
 		return WebhookEventTypeEnumBankConnectionUpdated, nil
+	case "bank_insights.updated":
+		return WebhookEventTypeEnumBankInsightsUpdated, nil
 	}
 	var t WebhookEventTypeEnum
 	return "", fmt.Errorf("%s is not a valid %T", s, t)

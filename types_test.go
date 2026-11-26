@@ -933,6 +933,22 @@ func TestSettersClientResponse(t *testing.T) {
 		assert.NotNil(t, obj.explicitFields)
 	})
 
+	t.Run("SetHasClientPortal", func(t *testing.T) {
+		obj := &ClientResponse{}
+		var fernTestValueHasClientPortal *bool
+		obj.SetHasClientPortal(fernTestValueHasClientPortal)
+		assert.Equal(t, fernTestValueHasClientPortal, obj.HasClientPortal)
+		assert.NotNil(t, obj.explicitFields)
+	})
+
+	t.Run("SetOnboardingLinksCount", func(t *testing.T) {
+		obj := &ClientResponse{}
+		var fernTestValueOnboardingLinksCount *int
+		obj.SetOnboardingLinksCount(fernTestValueOnboardingLinksCount)
+		assert.Equal(t, fernTestValueOnboardingLinksCount, obj.OnboardingLinksCount)
+		assert.NotNil(t, obj.explicitFields)
+	})
+
 }
 
 func TestGettersClientResponse(t *testing.T) {
@@ -1227,6 +1243,72 @@ func TestGettersClientResponse(t *testing.T) {
 			}
 		}()
 		_ = obj.GetData() // Should return zero value
+	})
+
+	t.Run("GetHasClientPortal", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		var expected *bool
+		obj.HasClientPortal = expected
+
+		// Act & Assert
+		assert.Equal(t, expected, obj.GetHasClientPortal(), "getter should return the property value")
+	})
+
+	t.Run("GetHasClientPortal_NilValue", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		obj.HasClientPortal = nil
+
+		// Act & Assert
+		assert.Nil(t, obj.GetHasClientPortal(), "getter should return nil when property is nil")
+	})
+
+	t.Run("GetHasClientPortal_NilReceiver", func(t *testing.T) {
+		t.Parallel()
+		var obj *ClientResponse
+		// Should not panic - getters should handle nil receiver gracefully
+		defer func() {
+			if r := recover(); r != nil {
+				t.Errorf("Getter panicked on nil receiver: %v", r)
+			}
+		}()
+		_ = obj.GetHasClientPortal() // Should return zero value
+	})
+
+	t.Run("GetOnboardingLinksCount", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		var expected *int
+		obj.OnboardingLinksCount = expected
+
+		// Act & Assert
+		assert.Equal(t, expected, obj.GetOnboardingLinksCount(), "getter should return the property value")
+	})
+
+	t.Run("GetOnboardingLinksCount_NilValue", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		obj.OnboardingLinksCount = nil
+
+		// Act & Assert
+		assert.Nil(t, obj.GetOnboardingLinksCount(), "getter should return nil when property is nil")
+	})
+
+	t.Run("GetOnboardingLinksCount_NilReceiver", func(t *testing.T) {
+		t.Parallel()
+		var obj *ClientResponse
+		// Should not panic - getters should handle nil receiver gracefully
+		defer func() {
+			if r := recover(); r != nil {
+				t.Errorf("Getter panicked on nil receiver: %v", r)
+			}
+		}()
+		_ = obj.GetOnboardingLinksCount() // Should return zero value
 	})
 
 }
@@ -1550,6 +1632,68 @@ func TestSettersMarkExplicitClientResponse(t *testing.T) {
 
 		// Act
 		obj.SetData(fernTestValueData)
+
+		// Assert - object with explicitly set field can be marshaled/unmarshaled
+		bytes, err := json.Marshal(obj)
+		require.NoError(t, err, "marshaling should succeed for test setup")
+
+		// This test ensures JSON marshaling and unmarshaling succeed when the field has a zero/nil value
+		// Detect if marshaled JSON is an object or primitive to use correct unmarshal target
+		if len(bytes) > 0 && bytes[0] == '{' {
+			// JSON object - unmarshal into map
+			var unmarshaled map[string]interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		} else {
+			// JSON primitive (string, number, boolean, null) - unmarshal into interface{}
+			var unmarshaled interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		}
+
+		// Note: This does not explicitly assert the presence of a specific JSON field
+		// It verifies that setting a field via setter allows successful JSON round-trip
+	})
+
+	t.Run("SetHasClientPortal_MarksExplicit", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		var fernTestValueHasClientPortal *bool
+
+		// Act
+		obj.SetHasClientPortal(fernTestValueHasClientPortal)
+
+		// Assert - object with explicitly set field can be marshaled/unmarshaled
+		bytes, err := json.Marshal(obj)
+		require.NoError(t, err, "marshaling should succeed for test setup")
+
+		// This test ensures JSON marshaling and unmarshaling succeed when the field has a zero/nil value
+		// Detect if marshaled JSON is an object or primitive to use correct unmarshal target
+		if len(bytes) > 0 && bytes[0] == '{' {
+			// JSON object - unmarshal into map
+			var unmarshaled map[string]interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		} else {
+			// JSON primitive (string, number, boolean, null) - unmarshal into interface{}
+			var unmarshaled interface{}
+			err = json.Unmarshal(bytes, &unmarshaled)
+			require.NoError(t, err, "unmarshaling should succeed for test verification")
+		}
+
+		// Note: This does not explicitly assert the presence of a specific JSON field
+		// It verifies that setting a field via setter allows successful JSON round-trip
+	})
+
+	t.Run("SetOnboardingLinksCount_MarksExplicit", func(t *testing.T) {
+		t.Parallel()
+		// Arrange
+		obj := &ClientResponse{}
+		var fernTestValueOnboardingLinksCount *int
+
+		// Act
+		obj.SetOnboardingLinksCount(fernTestValueOnboardingLinksCount)
 
 		// Assert - object with explicitly set field can be marshaled/unmarshaled
 		bytes, err := json.Marshal(obj)
@@ -9617,6 +9761,13 @@ func TestEnumWebhookEventTypeEnum(t *testing.T) {
 		val, err := NewWebhookEventTypeEnumFromString("bank_connection.updated")
 		assert.NoError(t, err, "valid enum value should not return error")
 		assert.Equal(t, WebhookEventTypeEnum("bank_connection.updated"), val, "enum value should match expected wire value")
+	})
+
+	t.Run("NewFromString_bank_insights_updated", func(t *testing.T) {
+		t.Parallel()
+		val, err := NewWebhookEventTypeEnumFromString("bank_insights.updated")
+		assert.NoError(t, err, "valid enum value should not return error")
+		assert.Equal(t, WebhookEventTypeEnum("bank_insights.updated"), val, "enum value should match expected wire value")
 	})
 
 	t.Run("NewFromString_Invalid", func(t *testing.T) {

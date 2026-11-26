@@ -28,6 +28,11 @@ var ErrorCodes internal.ErrorCodes = internal.ErrorCodes{
 			APIError: apiError,
 		}
 	},
+	424: func(apiError *core.APIError) error {
+		return &FailedDependencyError{
+			APIError: apiError,
+		}
+	},
 	409: func(apiError *core.APIError) error {
 		return &ConflictError{
 			APIError: apiError,

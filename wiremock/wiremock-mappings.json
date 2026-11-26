@@ -14,7 +14,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"items\": [\n    {\n      \"id\": \"client_As2fD1gaX2\",\n      \"created_at\": \"2025-01-01T00:00:00Z\",\n      \"updated_at\": \"2025-01-01T00:00:00Z\",\n      \"correlation_id\": \"correlation_id\",\n      \"name\": \"ACME Corp\",\n      \"type\": \"corporate\",\n      \"jurisdiction\": \"eu\",\n      \"company_number\": \"company_number\",\n      \"status\": \"active\",\n      \"limits\": [\n        {\n          \"currency\": \"eur\",\n          \"max_maturity_days\": 90,\n          \"limit\": \"200000.00\",\n          \"rate\": \"2.50\",\n          \"outstanding\": \"100657.89\",\n          \"available\": \"99342.11\",\n          \"created_at\": \"2026-09-11T10:00:00Z\",\n          \"updated_at\": \"2026-09-11T10:00:00Z\"\n        }\n      ],\n      \"data\": {\n        \"key\": \"value\"\n      }\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"client_As2fD1gaX2\",\n      \"created_at\": \"2025-01-01T00:00:00Z\",\n      \"updated_at\": \"2025-01-01T00:00:00Z\",\n      \"correlation_id\": \"correlation_id\",\n      \"name\": \"ACME Corp\",\n      \"type\": \"corporate\",\n      \"jurisdiction\": \"eu\",\n      \"company_number\": \"company_number\",\n      \"status\": \"active\",\n      \"limits\": [\n        {\n          \"currency\": \"eur\",\n          \"max_maturity_days\": 90,\n          \"limit\": \"200000.00\",\n          \"rate\": \"2.50\",\n          \"outstanding\": \"100657.89\",\n          \"available\": \"99342.11\",\n          \"created_at\": \"2026-09-11T10:00:00Z\",\n          \"updated_at\": \"2026-09-11T10:00:00Z\"\n        }\n      ],\n      \"data\": {\n        \"key\": \"value\"\n      },\n      \"has_client_portal\": true,\n      \"onboarding_links_count\": 2\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -46,7 +46,7 @@
       },
       "response": {
         "status": 201,
-        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  }\n}",
+        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  },\n  \"has_client_portal\": true,\n  \"onboarding_links_count\": 2\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -207,7 +207,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"items\": [\n    {\n      \"id\": \"client_As2fD1gaX2\",\n      \"created_at\": \"2025-01-01T00:00:00Z\",\n      \"updated_at\": \"2025-01-01T00:00:00Z\",\n      \"correlation_id\": \"correlation_id\",\n      \"name\": \"ACME Corp\",\n      \"type\": \"corporate\",\n      \"jurisdiction\": \"eu\",\n      \"company_number\": \"company_number\",\n      \"status\": \"active\",\n      \"limits\": [\n        {\n          \"currency\": \"eur\",\n          \"max_maturity_days\": 90,\n          \"limit\": \"200000.00\",\n          \"rate\": \"2.50\",\n          \"outstanding\": \"100657.89\",\n          \"available\": \"99342.11\",\n          \"created_at\": \"2026-09-11T10:00:00Z\",\n          \"updated_at\": \"2026-09-11T10:00:00Z\"\n        }\n      ],\n      \"data\": {\n        \"key\": \"value\"\n      }\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"client_As2fD1gaX2\",\n      \"created_at\": \"2025-01-01T00:00:00Z\",\n      \"updated_at\": \"2025-01-01T00:00:00Z\",\n      \"correlation_id\": \"correlation_id\",\n      \"name\": \"ACME Corp\",\n      \"type\": \"corporate\",\n      \"jurisdiction\": \"eu\",\n      \"company_number\": \"company_number\",\n      \"status\": \"active\",\n      \"limits\": [\n        {\n          \"currency\": \"eur\",\n          \"max_maturity_days\": 90,\n          \"limit\": \"200000.00\",\n          \"rate\": \"2.50\",\n          \"outstanding\": \"100657.89\",\n          \"available\": \"99342.11\",\n          \"created_at\": \"2026-09-11T10:00:00Z\",\n          \"updated_at\": \"2026-09-11T10:00:00Z\"\n        }\n      ],\n      \"data\": {\n        \"key\": \"value\"\n      },\n      \"has_client_portal\": true,\n      \"onboarding_links_count\": 2\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -244,7 +244,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  }\n}",
+        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  },\n  \"has_client_portal\": true,\n  \"onboarding_links_count\": 2\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -280,7 +280,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  }\n}",
+        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  },\n  \"has_client_portal\": true,\n  \"onboarding_links_count\": 2\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -571,7 +571,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  }\n}",
+        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  },\n  \"has_client_portal\": true,\n  \"onboarding_links_count\": 2\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -711,7 +711,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  }\n}",
+        "body": "{\n  \"id\": \"client_As2fD1gaX2\",\n  \"created_at\": \"2025-01-01T00:00:00Z\",\n  \"updated_at\": \"2025-01-01T00:00:00Z\",\n  \"correlation_id\": \"correlation_id\",\n  \"name\": \"ACME Corp\",\n  \"type\": \"corporate\",\n  \"jurisdiction\": \"eu\",\n  \"company_number\": \"company_number\",\n  \"status\": \"active\",\n  \"limits\": [\n    {\n      \"currency\": \"eur\",\n      \"max_maturity_days\": 90,\n      \"limit\": \"200000.00\",\n      \"rate\": \"2.50\",\n      \"outstanding\": \"100657.89\",\n      \"available\": \"99342.11\",\n      \"created_at\": \"2026-09-11T10:00:00Z\",\n      \"updated_at\": \"2026-09-11T10:00:00Z\"\n    }\n  ],\n  \"data\": {\n    \"key\": \"value\"\n  },\n  \"has_client_portal\": true,\n  \"onboarding_links_count\": 2\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -931,6 +931,372 @@
         }
       },
       "uuid": "3c046046-e32e-4f6c-9483-e82b68d2872d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3172a8a0-3733-4170-b01f-ea226242125b",
+      "name": "List client bank connection links - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-connections/links",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "[\n  {\n    \"id\": \"bc_link_As2fD1gaX2\",\n    \"client_id\": \"client_01QVD7h1vv\",\n    \"link_type\": \"new\",\n    \"status\": \"pending\",\n    \"url\": \"url\",\n    \"connection_id\": \"connection_id\",\n    \"duplicate_connection_id\": \"duplicate_connection_id\",\n    \"features\": [\n      \"transactions\",\n      \"balance\",\n      \"assets\"\n    ],\n    \"expires_at\": \"2026-10-09T10:00:00Z\",\n    \"completed_at\": \"2024-01-15T09:30:00Z\",\n    \"created_at\": \"2026-10-02T10:00:00Z\"\n  }\n]",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3172a8a0-3733-4170-b01f-ea226242125b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "1ec6d37f-0943-4b9b-b8f7-e5254aaec845",
+      "name": "Start a client bank connection - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-connections/links",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"id\": \"bc_link_As2fD1gaX2\",\n  \"client_id\": \"client_01QVD7h1vv\",\n  \"link_type\": \"new\",\n  \"status\": \"pending\",\n  \"url\": \"url\",\n  \"connection_id\": \"connection_id\",\n  \"duplicate_connection_id\": \"duplicate_connection_id\",\n  \"features\": [\n    \"transactions\",\n    \"balance\",\n    \"assets\"\n  ],\n  \"expires_at\": \"2026-10-09T10:00:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"created_at\": \"2026-10-02T10:00:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "1ec6d37f-0943-4b9b-b8f7-e5254aaec845",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b2027e47-4f75-4f9f-8c04-e60ece557a0c",
+      "name": "List client bank connections - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-connections",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "[\n  {\n    \"id\": \"bc_conn_K3mP9xQ2wL\",\n    \"client_id\": \"client_01QVD7h1vv\",\n    \"institution_id\": \"institution_id\",\n    \"institution_name\": \"institution_name\",\n    \"status\": \"active\",\n    \"status_reason\": \"reauth_required\",\n    \"features\": [\n      \"transactions\",\n      \"balance\",\n      \"assets\"\n    ],\n    \"consent_expires_at\": \"2024-01-15T09:30:00Z\",\n    \"last_synced_at\": \"2024-01-15T09:30:00Z\",\n    \"removal_requested_at\": \"2024-01-15T09:30:00Z\",\n    \"removed_at\": \"2024-01-15T09:30:00Z\",\n    \"created_at\": \"2026-10-02T10:05:00Z\",\n    \"accounts\": [\n      {\n        \"id\": \"bc_acct_Pq7Rs2Tu9V\",\n        \"name\": \"Business Current Account\",\n        \"mask\": \"4007\",\n        \"currency\": \"GBP\",\n        \"current_balance\": \"12500.40\"\n      }\n    ],\n    \"can_refresh\": false,\n    \"missing_features\": [\n      \"assets\"\n    ]\n  }\n]",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b2027e47-4f75-4f9f-8c04-e60ece557a0c",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5e4ea545-8fc4-4085-82e1-6f72caa9c68f",
+      "name": "Refresh a client bank connection - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-connections/{connection_id}/links",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          },
+          "connection_id": {
+            "equalTo": "connection_id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"id\": \"bc_link_As2fD1gaX2\",\n  \"client_id\": \"client_01QVD7h1vv\",\n  \"link_type\": \"new\",\n  \"status\": \"pending\",\n  \"url\": \"url\",\n  \"connection_id\": \"connection_id\",\n  \"duplicate_connection_id\": \"duplicate_connection_id\",\n  \"features\": [\n    \"transactions\",\n    \"balance\",\n    \"assets\"\n  ],\n  \"expires_at\": \"2026-10-09T10:00:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"created_at\": \"2026-10-02T10:00:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5e4ea545-8fc4-4085-82e1-6f72caa9c68f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "75d85906-2ff6-4b13-9a9b-08e16ca45458",
+      "name": "List client bank reports - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-reports",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "[\n  {\n    \"id\": \"bc_rep_Qr5St6Uv7W\",\n    \"client_id\": \"client_01QVD7h1vv\",\n    \"report_type\": \"asset_report\",\n    \"status\": \"pending\",\n    \"days_requested\": 730,\n    \"file_url\": \"file_url\",\n    \"ready_at\": \"2024-01-15T09:30:00Z\",\n    \"created_at\": \"2026-10-02T10:05:00Z\"\n  }\n]",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "75d85906-2ff6-4b13-9a9b-08e16ca45458",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d75702bd-f1e8-42ad-835c-6c5f19df711e",
+      "name": "Get a client bank report - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-reports/{report_id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          },
+          "report_id": {
+            "equalTo": "report_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"id\": \"bc_rep_Qr5St6Uv7W\",\n  \"client_id\": \"client_01QVD7h1vv\",\n  \"report_type\": \"asset_report\",\n  \"status\": \"pending\",\n  \"days_requested\": 730,\n  \"file_url\": \"file_url\",\n  \"ready_at\": \"2024-01-15T09:30:00Z\",\n  \"created_at\": \"2026-10-02T10:05:00Z\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d75702bd-f1e8-42ad-835c-6c5f19df711e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "21decf14-60cc-4ef1-942f-6f5cd9e81ba2",
+      "name": "Get client bank insights - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-insights",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"client_id\": \"client_66o6PEhcfI\",\n  \"calculated_at\": \"2026-10-30T06:12:00Z\",\n  \"sharing\": true,\n  \"as_of\": \"2026-10-30\",\n  \"history_start\": \"2024-11-02\",\n  \"history_days\": 728,\n  \"insights_start\": \"2024-12-02\",\n  \"ready\": true,\n  \"period_start\": \"2025-11-01\",\n  \"period_end\": \"2026-10-30\",\n  \"currency\": \"eur\",\n  \"fx_rate_date\": \"2023-01-15\",\n  \"fx_rates\": {\n    \"key\": \"value\"\n  },\n  \"unconverted_currencies\": [\n    \"CHF\"\n  ],\n  \"figures\": {\n    \"month_count\": \"11.97\",\n    \"money_in\": {\n      \"figure\": \"money_in\",\n      \"total\": \"44012.40\",\n      \"average_monthly\": \"3667.70\"\n    },\n    \"income\": {\n      \"figure\": \"income\",\n      \"total\": \"37070.40\",\n      \"average_monthly\": \"3089.20\",\n      \"share_of_money_in\": \"share_of_money_in\",\n      \"low_coverage\": true,\n      \"sources\": [\n        {\n          \"figure\": \"income.sources.acme_payroll\",\n          \"name\": \"ACME PAYROLL\",\n          \"average_monthly\": \"2980.00\",\n          \"last_received\": \"2026-10-30\",\n          \"months_received\": 12,\n          \"months_total\": 12\n        }\n      ]\n    },\n    \"other_money_in\": {\n      \"figure\": \"money_in\",\n      \"total\": \"44012.40\",\n      \"average_monthly\": \"3667.70\"\n    },\n    \"outgoings\": {\n      \"average_monthly\": \"2846.20\",\n      \"fixed\": {\n        \"figure\": \"outgoings.fixed\",\n        \"average_monthly\": \"1410.00\",\n        \"categories\": [\n          {\n            \"figure\": \"outgoings.fixed.rent_and_utilities\",\n            \"category\": \"rent_and_utilities\",\n            \"average_monthly\": \"1100.00\"\n          }\n        ]\n      },\n      \"flexible\": {\n        \"figure\": \"outgoings.fixed\",\n        \"average_monthly\": \"1410.00\",\n        \"categories\": [\n          {\n            \"figure\": \"outgoings.fixed.rent_and_utilities\",\n            \"category\": \"rent_and_utilities\",\n            \"average_monthly\": \"1100.00\"\n          }\n        ]\n      }\n    },\n    \"affordability\": \"243.00\",\n    \"money_in_minus_out\": \"money_in_minus_out\",\n    \"months\": [\n      {\n        \"figure\": \"months.2025-12\",\n        \"month\": \"2025-12\",\n        \"start\": \"2025-12-01\",\n        \"end\": \"2025-12-31\",\n        \"partial\": false,\n        \"income\": \"3080.80\",\n        \"fixed\": \"1410.00\",\n        \"flexible\": \"1890.00\",\n        \"affordability\": \"-219.20\",\n        \"lowest_balance\": {\n          \"figure\": \"balance.lowest\",\n          \"amount\": \"-120.50\",\n          \"date\": \"2026-03-12\"\n        }\n      }\n    ],\n    \"balance\": {\n      \"start\": \"2023-01-15\",\n      \"end\": \"2023-01-15\",\n      \"average\": \"average\",\n      \"lowest\": {\n        \"figure\": \"balance.lowest\",\n        \"amount\": \"-120.50\",\n        \"date\": \"2026-03-12\"\n      },\n      \"negative_days_30\": {\n        \"figure\": \"balance.negative_days_30\",\n        \"count\": 3\n      },\n      \"negative_days_period\": {\n        \"figure\": \"balance.negative_days_30\",\n        \"count\": 3\n      },\n      \"accounts_without_balance\": [\n        \"bc_acct_Pq7Rs2Tu9V\"\n      ]\n    },\n    \"debt\": {\n      \"figure\": \"debt\",\n      \"total_monthly\": \"720.00\",\n      \"lender_count\": 2,\n      \"lenders\": [\n        {\n          \"figure\": \"debt.lenders.barclaycard\",\n          \"name\": \"BARCLAYCARD\",\n          \"average_monthly\": \"400.00\",\n          \"last_paid\": \"2026-10-05\"\n        }\n      ]\n    },\n    \"risk_markers\": [\n      {\n        \"figure\": \"risk_markers.gambling\",\n        \"marker\": \"gambling\",\n        \"count\": 7,\n        \"amount\": \"210.00\"\n      }\n    ],\n    \"recurring\": {\n      \"incoming\": [\n        {\n          \"figure\": \"recurring.out.octopus_energy\",\n          \"name\": \"OCTOPUS ENERGY\",\n          \"frequency\": \"weekly\",\n          \"typical_amount\": \"96.40\",\n          \"last_date\": \"2026-10-12\"\n        }\n      ],\n      \"outgoing\": [\n        {\n          \"figure\": \"recurring.out.octopus_energy\",\n          \"name\": \"OCTOPUS ENERGY\",\n          \"frequency\": \"weekly\",\n          \"typical_amount\": \"96.40\",\n          \"last_date\": \"2026-10-12\"\n        }\n      ]\n    },\n    \"financial_difficulty\": {\n      \"raised\": true,\n      \"conditions\": [\n        {\n          \"figure\": \"financial_difficulty.returned_direct_debit\",\n          \"condition\": \"returned_direct_debit\",\n          \"met\": true\n        }\n      ]\n    },\n    \"accounts\": [\n      {\n        \"account_id\": \"bc_acct_Pq7Rs2Tu9V\",\n        \"in_balance\": true\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "21decf14-60cc-4ef1-942f-6f5cd9e81ba2",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d9a21030-e0b4-4822-8988-a9cf70bfc04d",
+      "name": "List client bank transactions - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-transactions",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"bc_txn_Ab3Cd4Ef5G\",\n      \"connection_id\": \"bc_conn_K3mP9xQ2wL\",\n      \"account_id\": \"bc_acct_Pq7Rs2Tu9V\",\n      \"amount\": \"-42.50\",\n      \"currency\": \"currency\",\n      \"date\": \"2026-09-30\",\n      \"authorized_date\": \"2023-01-15\",\n      \"description\": \"description\",\n      \"merchant_name\": \"merchant_name\",\n      \"category\": \"category\",\n      \"pending\": false\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true,\n  \"totals\": [\n    {\n      \"currency\": \"GBP\",\n      \"amount\": \"-1250.40\",\n      \"count\": 42\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d9a21030-e0b4-4822-8988-a9cf70bfc04d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "53fe0a35-7470-455e-92c8-65040d1cef15",
+      "name": "Export client bank transactions - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-transactions/export",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "\"string\"",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "53fe0a35-7470-455e-92c8-65040d1cef15",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "aa7040cb-f510-4ae0-b646-bc6abe716c9e",
+      "name": "List client bank balance history - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/bank-balance-snapshots",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"bc_bal_Hj6Kl7Mn8P\",\n      \"account_id\": \"bc_acct_Pq7Rs2Tu9V\",\n      \"current_balance\": \"current_balance\",\n      \"available_balance\": \"available_balance\",\n      \"currency\": \"currency\",\n      \"checked_at\": \"2026-10-02T06:00:00Z\"\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "aa7040cb-f510-4ae0-b646-bc6abe716c9e",
       "persistent": true,
       "priority": 3,
       "metadata": {
@@ -2395,7 +2761,7 @@
       },
       "response": {
         "status": 200,
-        "body": "{\n  \"items\": [\n    {\n      \"id\": \"wlog_abc123\",\n      \"webhook_id\": \"webhook_xyz789\",\n      \"created_at\": \"2025-04-14T15:30:00Z\",\n      \"updated_at\": \"2025-04-14T15:30:05Z\",\n      \"event_type\": \"loan.updated\",\n      \"webhook_url\": \"https://example.com/webhook\",\n      \"success\": true,\n      \"status_code\": 200,\n      \"error_message\": \"error_message\",\n      \"request_duration_ms\": 153,\n      \"request_body\": {\n        \"data\": {\n          \"id\": \"loan_12345\",\n          \"new_status\": \"active\",\n          \"old_status\": \"pending\",\n          \"updated_at\": \"2023-05-01T10:00:00Z\"\n        },\n        \"event_type\": \"loan.updated\",\n        \"id\": \"evt_1744810323_partner_0\",\n        \"subscription_id\": \"webhook_5uNMts5hRr\",\n        \"triggered_at\": \"2025-04-16T13:32:03.680615+00:00Z\"\n      }\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"wlog_abc123\",\n      \"webhook_id\": \"webhook_xyz789\",\n      \"created_at\": \"2025-04-14T15:30:00Z\",\n      \"updated_at\": \"2025-04-14T15:30:05Z\",\n      \"event_type\": \"loan.updated\",\n      \"webhook_url\": \"https://example.com/webhook\",\n      \"success\": true,\n      \"status_code\": 200,\n      \"error_message\": \"error_message\",\n      \"request_duration_ms\": 153,\n      \"request_body\": {\n        \"data\": {\n          \"id\": \"loan_12345\",\n          \"new_status\": \"active\",\n          \"old_status\": \"pending\",\n          \"updated_at\": \"2023-05-01T10:00:00Z\"\n        },\n        \"event_type\": \"loan.updated\",\n        \"id\": \"evt_3f1c2b9e-6a1d-4c7e-9f2b-1a2b3c4d5e6f\",\n        \"subscription_id\": \"webhook_5uNMts5hRr\",\n        \"triggered_at\": \"2025-04-16T13:32:03.680615Z\"\n      }\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true\n}",
         "headers": {
           "Content-Type": "application/json"
         }
@@ -2884,9 +3250,198 @@
           }
         }
       }
+    },
+    {
+      "id": "99f664a2-b72f-4a22-b783-bbcc5a397a7d",
+      "name": "List a client's onboarding links - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/onboarding-links",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"items\": [\n    {\n      \"id\": \"onb_link_As2fD1gaX2\",\n      \"client_id\": \"client_As2fD1gaX2\",\n      \"person_type\": \"contact\",\n      \"person_id\": \"contact_As2fD1gaX2\",\n      \"person_name\": \"Claire Martin\",\n      \"person_first_name\": \"Claire\",\n      \"person_last_name\": \"person_last_name\",\n      \"person_email\": \"person_email\",\n      \"person_phone\": \"person_phone\",\n      \"status\": \"sent\",\n      \"share_method\": \"email\",\n      \"language\": \"en\",\n      \"created_via\": \"console\",\n      \"created_by_name\": \"created_by_name\",\n      \"created_at\": \"2026-11-20T10:00:00Z\",\n      \"expires_at\": \"2026-12-20T10:00:00Z\",\n      \"first_opened_at\": \"2024-01-15T09:30:00Z\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"expired_at\": \"2024-01-15T09:30:00Z\",\n      \"cancelled_at\": \"2024-01-15T09:30:00Z\",\n      \"cancel_reason\": \"manual\",\n      \"reminders_sent_count\": 1,\n      \"last_reminded_at\": \"2024-01-15T09:30:00Z\",\n      \"steps\": [\n        {\n          \"id\": \"onb_step_As2fD1gaX2\",\n          \"step_type\": \"id_verification\",\n          \"action\": \"verify_id\",\n          \"status\": \"pending\",\n          \"is_reconnect\": false\n        }\n      ],\n      \"latest_activity\": {\n        \"id\": \"onb_evt_As2fD1gaX2\",\n        \"event_type\": \"created\",\n        \"actor_type\": \"ops\",\n        \"created_at\": \"2026-11-20T10:00:00Z\"\n      }\n    }\n  ],\n  \"page\": 1,\n  \"page_size\": 1,\n  \"items_in_page\": 1,\n  \"total_items\": 1,\n  \"total_pages\": 1,\n  \"has_next\": true,\n  \"has_previous\": true,\n  \"counts\": {\n    \"key\": 1\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "99f664a2-b72f-4a22-b783-bbcc5a397a7d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "379a20ec-40e9-4bbf-8f34-9e5a86e0a73d",
+      "name": "Create an onboarding link - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/onboarding-links",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"id\": \"onb_link_As2fD1gaX2\",\n  \"client_id\": \"client_As2fD1gaX2\",\n  \"person_type\": \"contact\",\n  \"person_id\": \"contact_As2fD1gaX2\",\n  \"person_name\": \"Claire Martin\",\n  \"person_first_name\": \"Claire\",\n  \"person_last_name\": \"person_last_name\",\n  \"person_email\": \"person_email\",\n  \"person_phone\": \"person_phone\",\n  \"status\": \"sent\",\n  \"share_method\": \"email\",\n  \"language\": \"en\",\n  \"created_via\": \"console\",\n  \"created_by_name\": \"created_by_name\",\n  \"created_at\": \"2026-11-20T10:00:00Z\",\n  \"expires_at\": \"2026-12-20T10:00:00Z\",\n  \"first_opened_at\": \"2024-01-15T09:30:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"expired_at\": \"2024-01-15T09:30:00Z\",\n  \"cancelled_at\": \"2024-01-15T09:30:00Z\",\n  \"cancel_reason\": \"manual\",\n  \"reminders_sent_count\": 1,\n  \"last_reminded_at\": \"2024-01-15T09:30:00Z\",\n  \"steps\": [\n    {\n      \"id\": \"onb_step_As2fD1gaX2\",\n      \"step_type\": \"id_verification\",\n      \"action\": \"verify_id\",\n      \"status\": \"pending\",\n      \"is_reconnect\": false,\n      \"started_at\": \"2024-01-15T09:30:00Z\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"declined_at\": \"2024-01-15T09:30:00Z\"\n    }\n  ],\n  \"latest_activity\": {\n    \"id\": \"onb_evt_As2fD1gaX2\",\n    \"step_id\": \"step_id\",\n    \"event_type\": \"created\",\n    \"actor_type\": \"ops\",\n    \"actor_name\": \"actor_name\",\n    \"details\": {\n      \"key\": \"value\"\n    },\n    \"created_at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"url\": \"https://portal.renofund.com/o/AbCdEfGhIjKlMnOpQrStUv\",\n  \"personal_note\": \"personal_note\",\n  \"replaces_link_id\": \"replaces_link_id\",\n  \"activities\": [\n    {\n      \"id\": \"onb_evt_As2fD1gaX2\",\n      \"step_id\": \"step_id\",\n      \"event_type\": \"created\",\n      \"actor_type\": \"ops\",\n      \"actor_name\": \"actor_name\",\n      \"details\": {\n        \"key\": \"value\"\n      },\n      \"created_at\": \"2026-11-20T10:00:00Z\"\n    }\n  ],\n  \"cancelled_link_id\": \"cancelled_link_id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "379a20ec-40e9-4bbf-8f34-9e5a86e0a73d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "0f8e02f5-5f57-4771-b348-7637fe5005ec",
+      "name": "Get an onboarding link - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/onboarding-links/{link_id}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          },
+          "link_id": {
+            "equalTo": "link_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"id\": \"onb_link_As2fD1gaX2\",\n  \"client_id\": \"client_As2fD1gaX2\",\n  \"person_type\": \"contact\",\n  \"person_id\": \"contact_As2fD1gaX2\",\n  \"person_name\": \"Claire Martin\",\n  \"person_first_name\": \"Claire\",\n  \"person_last_name\": \"person_last_name\",\n  \"person_email\": \"person_email\",\n  \"person_phone\": \"person_phone\",\n  \"status\": \"sent\",\n  \"share_method\": \"email\",\n  \"language\": \"en\",\n  \"created_via\": \"console\",\n  \"created_by_name\": \"created_by_name\",\n  \"created_at\": \"2026-11-20T10:00:00Z\",\n  \"expires_at\": \"2026-12-20T10:00:00Z\",\n  \"first_opened_at\": \"2024-01-15T09:30:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"expired_at\": \"2024-01-15T09:30:00Z\",\n  \"cancelled_at\": \"2024-01-15T09:30:00Z\",\n  \"cancel_reason\": \"manual\",\n  \"reminders_sent_count\": 1,\n  \"last_reminded_at\": \"2024-01-15T09:30:00Z\",\n  \"steps\": [\n    {\n      \"id\": \"onb_step_As2fD1gaX2\",\n      \"step_type\": \"id_verification\",\n      \"action\": \"verify_id\",\n      \"status\": \"pending\",\n      \"is_reconnect\": false,\n      \"started_at\": \"2024-01-15T09:30:00Z\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"declined_at\": \"2024-01-15T09:30:00Z\"\n    }\n  ],\n  \"latest_activity\": {\n    \"id\": \"onb_evt_As2fD1gaX2\",\n    \"step_id\": \"step_id\",\n    \"event_type\": \"created\",\n    \"actor_type\": \"ops\",\n    \"actor_name\": \"actor_name\",\n    \"details\": {\n      \"key\": \"value\"\n    },\n    \"created_at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"url\": \"https://portal.renofund.com/o/AbCdEfGhIjKlMnOpQrStUv\",\n  \"personal_note\": \"personal_note\",\n  \"replaces_link_id\": \"replaces_link_id\",\n  \"activities\": [\n    {\n      \"id\": \"onb_evt_As2fD1gaX2\",\n      \"step_id\": \"step_id\",\n      \"event_type\": \"created\",\n      \"actor_type\": \"ops\",\n      \"actor_name\": \"actor_name\",\n      \"details\": {\n        \"key\": \"value\"\n      },\n      \"created_at\": \"2026-11-20T10:00:00Z\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "0f8e02f5-5f57-4771-b348-7637fe5005ec",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ec884f19-c64d-4c78-895e-89a72467041a",
+      "name": "Cancel an onboarding link - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/onboarding-links/{link_id}/cancel",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          },
+          "link_id": {
+            "equalTo": "link_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"id\": \"onb_link_As2fD1gaX2\",\n  \"client_id\": \"client_As2fD1gaX2\",\n  \"person_type\": \"contact\",\n  \"person_id\": \"contact_As2fD1gaX2\",\n  \"person_name\": \"Claire Martin\",\n  \"person_first_name\": \"Claire\",\n  \"person_last_name\": \"person_last_name\",\n  \"person_email\": \"person_email\",\n  \"person_phone\": \"person_phone\",\n  \"status\": \"sent\",\n  \"share_method\": \"email\",\n  \"language\": \"en\",\n  \"created_via\": \"console\",\n  \"created_by_name\": \"created_by_name\",\n  \"created_at\": \"2026-11-20T10:00:00Z\",\n  \"expires_at\": \"2026-12-20T10:00:00Z\",\n  \"first_opened_at\": \"2024-01-15T09:30:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"expired_at\": \"2024-01-15T09:30:00Z\",\n  \"cancelled_at\": \"2024-01-15T09:30:00Z\",\n  \"cancel_reason\": \"manual\",\n  \"reminders_sent_count\": 1,\n  \"last_reminded_at\": \"2024-01-15T09:30:00Z\",\n  \"steps\": [\n    {\n      \"id\": \"onb_step_As2fD1gaX2\",\n      \"step_type\": \"id_verification\",\n      \"action\": \"verify_id\",\n      \"status\": \"pending\",\n      \"is_reconnect\": false,\n      \"started_at\": \"2024-01-15T09:30:00Z\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"declined_at\": \"2024-01-15T09:30:00Z\"\n    }\n  ],\n  \"latest_activity\": {\n    \"id\": \"onb_evt_As2fD1gaX2\",\n    \"step_id\": \"step_id\",\n    \"event_type\": \"created\",\n    \"actor_type\": \"ops\",\n    \"actor_name\": \"actor_name\",\n    \"details\": {\n      \"key\": \"value\"\n    },\n    \"created_at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"url\": \"https://portal.renofund.com/o/AbCdEfGhIjKlMnOpQrStUv\",\n  \"personal_note\": \"personal_note\",\n  \"replaces_link_id\": \"replaces_link_id\",\n  \"activities\": [\n    {\n      \"id\": \"onb_evt_As2fD1gaX2\",\n      \"step_id\": \"step_id\",\n      \"event_type\": \"created\",\n      \"actor_type\": \"ops\",\n      \"actor_name\": \"actor_name\",\n      \"details\": {\n        \"key\": \"value\"\n      },\n      \"created_at\": \"2026-11-20T10:00:00Z\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ec884f19-c64d-4c78-895e-89a72467041a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "972d0d87-9d8f-4c74-af42-febe815ae94e",
+      "name": "Send a reminder for an onboarding link - default",
+      "request": {
+        "urlPathTemplate": "/v2/clients/{client_id}/onboarding-links/{link_id}/remind",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "client_id": {
+            "equalTo": "client_id"
+          },
+          "link_id": {
+            "equalTo": "link_id"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"id\": \"onb_link_As2fD1gaX2\",\n  \"client_id\": \"client_As2fD1gaX2\",\n  \"person_type\": \"contact\",\n  \"person_id\": \"contact_As2fD1gaX2\",\n  \"person_name\": \"Claire Martin\",\n  \"person_first_name\": \"Claire\",\n  \"person_last_name\": \"person_last_name\",\n  \"person_email\": \"person_email\",\n  \"person_phone\": \"person_phone\",\n  \"status\": \"sent\",\n  \"share_method\": \"email\",\n  \"language\": \"en\",\n  \"created_via\": \"console\",\n  \"created_by_name\": \"created_by_name\",\n  \"created_at\": \"2026-11-20T10:00:00Z\",\n  \"expires_at\": \"2026-12-20T10:00:00Z\",\n  \"first_opened_at\": \"2024-01-15T09:30:00Z\",\n  \"completed_at\": \"2024-01-15T09:30:00Z\",\n  \"expired_at\": \"2024-01-15T09:30:00Z\",\n  \"cancelled_at\": \"2024-01-15T09:30:00Z\",\n  \"cancel_reason\": \"manual\",\n  \"reminders_sent_count\": 1,\n  \"last_reminded_at\": \"2024-01-15T09:30:00Z\",\n  \"steps\": [\n    {\n      \"id\": \"onb_step_As2fD1gaX2\",\n      \"step_type\": \"id_verification\",\n      \"action\": \"verify_id\",\n      \"status\": \"pending\",\n      \"is_reconnect\": false,\n      \"started_at\": \"2024-01-15T09:30:00Z\",\n      \"completed_at\": \"2024-01-15T09:30:00Z\",\n      \"declined_at\": \"2024-01-15T09:30:00Z\"\n    }\n  ],\n  \"latest_activity\": {\n    \"id\": \"onb_evt_As2fD1gaX2\",\n    \"step_id\": \"step_id\",\n    \"event_type\": \"created\",\n    \"actor_type\": \"ops\",\n    \"actor_name\": \"actor_name\",\n    \"details\": {\n      \"key\": \"value\"\n    },\n    \"created_at\": \"2026-11-20T10:00:00Z\"\n  },\n  \"url\": \"https://portal.renofund.com/o/AbCdEfGhIjKlMnOpQrStUv\",\n  \"personal_note\": \"personal_note\",\n  \"replaces_link_id\": \"replaces_link_id\",\n  \"activities\": [\n    {\n      \"id\": \"onb_evt_As2fD1gaX2\",\n      \"step_id\": \"step_id\",\n      \"event_type\": \"created\",\n      \"actor_type\": \"ops\",\n      \"actor_name\": \"actor_name\",\n      \"details\": {\n        \"key\": \"value\"\n      },\n      \"created_at\": \"2026-11-20T10:00:00Z\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "972d0d87-9d8f-4c74-af42-febe815ae94e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
     }
   ],
   "meta": {
-    "total": 85
+    "total": 100
   }
 }

@@ -1871,7 +1871,7 @@ client.Sandbox.WebhookTest(
 <dl>
 <dd>
 
-**eventType:** `*v2.WebhookEventTypeEnum` — Event type to trigger for the test. All subscriptions for this event type will be triggered if webhook_id is not provided.Possible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated
+**eventType:** `*v2.WebhookEventTypeEnum` — Event type to trigger for the test. All subscriptions for this event type will be triggered if webhook_id is not provided.Possible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated, bank_insights_updated
     
 </dd>
 </dl>
@@ -2255,6 +2255,731 @@ client.Accounts.GetClientAccount(
 <dd>
 
 **accountID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+## Bank connections
+<details><summary><code>client.BankConnections.ListClientBankConnectionLinks(ClientID) -> []*v2.BankConnectionLinkResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+The client's links, newest first; the url only while a link is pending. A finished link with duplicate_connection_id means the bank was already connected.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ListClientBankConnectionLinksRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ListClientBankConnectionLinks(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.CreateClientBankConnectionLink(ClientID) -> *v2.BankConnectionLinkResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns a link to the bank connection flow for one of your clients, valid for 7 days. Show it in your app or send it by any channel; it opens in a new tab or window. List the client's connections first, so a broken one is refreshed instead of the same bank being connected again.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.CreateClientBankConnectionLinkRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.CreateClientBankConnectionLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.ListClientBankConnections(ClientID) -> []*v2.BankConnectionPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+The client's connected banks with status, current balances and whether a refresh is needed, removed ones included.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ListClientBankConnectionsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ListClientBankConnections(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.CreateClientBankConnectionRefreshLink(ClientID, ConnectionID) -> *v2.BankConnectionLinkResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Returns a link that repairs or renews the connection, or asks for data it does not share yet. Only when the connection's can_refresh is true.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.CreateClientBankConnectionRefreshLinkRequest{
+        ClientID: "client_id",
+        ConnectionID: "connection_id",
+    }
+client.BankConnections.CreateClientBankConnectionRefreshLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**connectionID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.ListClientBankReports(ClientID) -> []*v2.BankReportPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Reports built from the client's bank connections, newest first.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ListClientBankReportsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ListClientBankReports(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.GetClientBankReport(ClientID, ReportID) -> *v2.BankReportPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+One report with a temporary link to its PDF once it is ready.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.GetClientBankReportRequest{
+        ClientID: "client_id",
+        ReportID: "report_id",
+    }
+client.BankConnections.GetClientBankReport(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**reportID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.GetClientBankInsights(ClientID) -> *v2.BankInsightPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Income, costs, affordability, monthly figures, balance, debt, risk markers, recurring payments and, for individuals, financial difficulty, calculated from the client's connected banks.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.GetClientBankInsightsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.GetClientBankInsights(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.ListClientBankTransactions(ClientID) -> *v2.BankTransactionPageBankTransactionPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+The client's transactions, with totals per currency over every match. History a reconnect sent again is left out. Search with q=(description:contains:x||merchant_name:contains:x); money in or out with amount:gt:0 or amount:lt:0.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ListClientBankTransactionsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ListClientBankTransactions(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**figure:** `*string` — Only the transactions an insight figure was calculated from: the figure key the bank insights give, e.g. outgoings.fixed.rent_and_utilities.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**page:** `*int` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**pageSize:** `*int` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**orderBy:** `*string` — Field to order the results by, e.g., 'date:desc' (the default)
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**q:** `*string` — Query string for filtering. Format: "field:operator:value;...". Supported fields: connection_id, account_id, amount, currency, date, authorized_date, description, merchant_name, category, pending. Supported operators: is, in, not_in, contains, not_contains, like, not_like, ilike, not_ilike, gt, gte, lt, lte, starts_with, ends_with, is_null, is_not_null.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.ExportClientBankTransactions(ClientID) -> string</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Every transaction the filters match, as CSV. Each export is recorded for the client.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ExportClientBankTransactionsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ExportClientBankTransactions(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**figure:** `*string` — Only the transactions an insight figure was calculated from: the figure key the bank insights give, e.g. outgoings.fixed.rent_and_utilities.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**orderBy:** `*string` — Field to order the rows by, e.g., 'date:desc' (the default)
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**q:** `*string` — Query string for filtering. Format: "field:operator:value;...". Supported fields: connection_id, account_id, amount, currency, date, authorized_date, description, merchant_name, category, pending. Supported operators: is, in, not_in, contains, not_contains, like, not_like, ilike, not_ilike, gt, gte, lt, lte, starts_with, ends_with, is_null, is_not_null.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.BankConnections.ListClientBankBalanceSnapshots(ClientID) -> *v2.PaginatedResponseBankBalanceSnapshotPortalResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+The daily balance readings of the client's accounts.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.ListClientBankBalanceSnapshotsRequest{
+        ClientID: "client_id",
+    }
+client.BankConnections.ListClientBankBalanceSnapshots(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**page:** `*int` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**pageSize:** `*int` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**orderBy:** `*string` — Field to order the results by, e.g., 'checked_at:desc'
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**q:** `*string` — Query string for filtering. Format: "field:operator:value;...". Supported fields: account_id, currency, checked_at. Supported operators: is, in, not_in, contains, not_contains, like, not_like, ilike, not_ilike, gt, gte, lt, lte, starts_with, ends_with, is_null, is_not_null.
     
 </dd>
 </dl>
@@ -5516,7 +6241,7 @@ client.Webhooks.CreateWebhookSubscription(
 <dl>
 <dd>
 
-**eventType:** `*v2.WebhookEventTypeEnum` — Event type to subscribe toPossible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated
+**eventType:** `*v2.WebhookEventTypeEnum` — Event type to subscribe toPossible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated, bank_insights_updated
     
 </dd>
 </dl>
@@ -5700,7 +6425,7 @@ client.Webhooks.UpdateWebhookSubscription(
 <dl>
 <dd>
 
-**eventType:** `*v2.WebhookEventTypeEnum` — Event type to subscribe toPossible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated
+**eventType:** `*v2.WebhookEventTypeEnum` — Event type to subscribe toPossible values: loan_updated, installment_updated, client_updated, client_limit_updated, partner_limit_updated, bank_connection_updated, bank_insights_updated
     
 </dd>
 </dl>
@@ -7113,6 +7838,423 @@ client.Drawdowns.ListDrawdownChecklists(
 <dd>
 
 **q:** `*string` — Query string for filtering. Format: "field:operator:value;...". Supported fields: . Supported operators: is, in, not_in, contains, not_contains, like, not_like, ilike, not_ilike, gt, gte, lt, lte, starts_with, ends_with, is_null, is_not_null.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+## Onboarding links
+<details><summary><code>client.OnboardingLinks.PartnerListClientOnboardingLinks(ClientID) -> *v2.OnboardingLinkListResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Retrieve onboarding links created for one of your clients, newest first, together with counts per state.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.PartnerListClientOnboardingLinksRequest{
+        ClientID: "client_id",
+    }
+client.OnboardingLinks.PartnerListClientOnboardingLinks(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**state:** `*v2.OnboardingLinkStateFilterEnum` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**page:** `*int` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**pageSize:** `*int` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.OnboardingLinks.PartnerCreateClientOnboardingLink(ClientID, request) -> *v2.OnboardingLinkCreateResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Create a 30-day no-login onboarding link for one of your client's people, with or without sending the email. Cancels any existing open link for the same person.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.OnboardingLinkCreatePayload{
+        ClientID: "client_id",
+        Steps: []v2.OnboardingLinkStepTypeEnum{
+            v2.OnboardingLinkStepTypeEnumIDVerification,
+            v2.OnboardingLinkStepTypeEnumOpenBanking,
+        },
+    }
+client.OnboardingLinks.PartnerCreateClientOnboardingLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**personType:** `*v2.OnboardingLinkPersonTypeEnum` — Whether `person_id` refers to a `contact` or a `client_user`. Required when `person_id` is given.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**personID:** `*string` — ID of an existing contact or client portal user of this client. Mutually exclusive with `new_person`.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**newPerson:** `*v2.OnboardingLinkNewPersonPayload` — Details of a new person to save as a contact of the client. Mutually exclusive with `person_id`.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**steps:** `[]*v2.OnboardingLinkStepTypeEnum` — One or more steps to include on the link: `id_verification` and/or `open_banking`.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**shareMethod:** `*v2.OnboardingLinkShareMethodEnum` — How the link is shared: `email` or `copy_link`.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**language:** `*string` — Language code (BCP 47 locale) from the partner's configured client portal languages. Defaults to the partner's default language when omitted.
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**personalNote:** `*string` — Optional personal note shown at the top of the email.
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.OnboardingLinks.PartnerGetClientOnboardingLink(ClientID, LinkID) -> *v2.OnboardingLinkDetailResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Retrieve a single onboarding link with its full address, step states, and activity history newest first.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.PartnerGetClientOnboardingLinkRequest{
+        ClientID: "client_id",
+        LinkID: "link_id",
+    }
+client.OnboardingLinks.PartnerGetClientOnboardingLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**linkID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.OnboardingLinks.PartnerCancelClientOnboardingLink(ClientID, LinkID) -> *v2.OnboardingLinkDetailResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Cancel an open onboarding link so it can no longer be used.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.PartnerCancelClientOnboardingLinkRequest{
+        ClientID: "client_id",
+        LinkID: "link_id",
+    }
+client.OnboardingLinks.PartnerCancelClientOnboardingLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**linkID:** `string` 
+    
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd>
+</dl>
+</details>
+
+<details><summary><code>client.OnboardingLinks.PartnerRemindClientOnboardingLink(ClientID, LinkID) -> *v2.OnboardingLinkDetailResponse</code></summary>
+<dl>
+<dd>
+
+#### 📝 Description
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+Email the reminder template listing remaining open steps for an open link whose person has an email address.
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### 🔌 Usage
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+```go
+request := &v2.PartnerRemindClientOnboardingLinkRequest{
+        ClientID: "client_id",
+        LinkID: "link_id",
+    }
+client.OnboardingLinks.PartnerRemindClientOnboardingLink(
+        context.TODO(),
+        request,
+    )
+}
+```
+</dd>
+</dl>
+</dd>
+</dl>
+
+#### ⚙️ Parameters
+
+<dl>
+<dd>
+
+<dl>
+<dd>
+
+**clientID:** `string` 
+    
+</dd>
+</dl>
+
+<dl>
+<dd>
+
+**linkID:** `string` 
     
 </dd>
 </dl>

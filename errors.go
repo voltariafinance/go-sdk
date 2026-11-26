@@ -31,7 +31,7 @@ func (b *BadRequestError) Unwrap() error {
 	return b.APIError
 }
 
-// Loan is not reviewable or already has a pending review request
+// The connection cannot or need not be refreshed
 type ConflictError struct {
 	*core.APIError
 	Body any
@@ -53,6 +53,30 @@ func (c *ConflictError) MarshalJSON() ([]byte, error) {
 
 func (c *ConflictError) Unwrap() error {
 	return c.APIError
+}
+
+// Bank connection provider unavailable
+type FailedDependencyError struct {
+	*core.APIError
+	Body any
+}
+
+func (f *FailedDependencyError) UnmarshalJSON(data []byte) error {
+	var body any
+	if err := json.Unmarshal(data, &body); err != nil {
+		return err
+	}
+	f.StatusCode = 424
+	f.Body = body
+	return nil
+}
+
+func (f *FailedDependencyError) MarshalJSON() ([]byte, error) {
+	return json.Marshal(f.Body)
+}
+
+func (f *FailedDependencyError) Unwrap() error {
+	return f.APIError
 }
 
 // Account is not authorised for this request

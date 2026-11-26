@@ -4,6 +4,7 @@ package client
 
 import (
 	accounts "github.com/voltariafinance/go-sdk/v2/accounts"
+	bankconnections "github.com/voltariafinance/go-sdk/v2/bankconnections"
 	clients "github.com/voltariafinance/go-sdk/v2/clients"
 	collections "github.com/voltariafinance/go-sdk/v2/collections"
 	core "github.com/voltariafinance/go-sdk/v2/core"
@@ -13,6 +14,7 @@ import (
 	internal "github.com/voltariafinance/go-sdk/v2/internal"
 	investors "github.com/voltariafinance/go-sdk/v2/investors"
 	loans "github.com/voltariafinance/go-sdk/v2/loans"
+	onboardinglinks "github.com/voltariafinance/go-sdk/v2/onboardinglinks"
 	option "github.com/voltariafinance/go-sdk/v2/option"
 	partners "github.com/voltariafinance/go-sdk/v2/partners"
 	recoveries "github.com/voltariafinance/go-sdk/v2/recoveries"
@@ -23,20 +25,22 @@ import (
 )
 
 type Client struct {
-	Clients      *clients.Client
-	Sandbox      *sandbox.Client
-	Accounts     *accounts.Client
-	Collections  *collections.Client
-	Documents    *documents.Client
-	Investors    *investors.Client
-	Installments *installments.Client
-	Loans        *loans.Client
-	Partners     *partners.Client
-	Recoveries   *recoveries.Client
-	Webhooks     *webhooks.Client
-	Repayments   *repayments.Client
-	Tasks        *tasks.Client
-	Drawdowns    *drawdowns.Client
+	Clients         *clients.Client
+	Sandbox         *sandbox.Client
+	Accounts        *accounts.Client
+	BankConnections *bankconnections.Client
+	Collections     *collections.Client
+	Documents       *documents.Client
+	Investors       *investors.Client
+	Installments    *installments.Client
+	Loans           *loans.Client
+	Partners        *partners.Client
+	Recoveries      *recoveries.Client
+	Webhooks        *webhooks.Client
+	Repayments      *repayments.Client
+	Tasks           *tasks.Client
+	Drawdowns       *drawdowns.Client
+	OnboardingLinks *onboardinglinks.Client
 
 	options *core.RequestOptions
 	baseURL string
@@ -46,22 +50,24 @@ type Client struct {
 func NewClient(opts ...option.RequestOption) *Client {
 	options := core.NewRequestOptions(opts...)
 	return &Client{
-		Clients:      clients.NewClient(options),
-		Sandbox:      sandbox.NewClient(options),
-		Accounts:     accounts.NewClient(options),
-		Collections:  collections.NewClient(options),
-		Documents:    documents.NewClient(options),
-		Investors:    investors.NewClient(options),
-		Installments: installments.NewClient(options),
-		Loans:        loans.NewClient(options),
-		Partners:     partners.NewClient(options),
-		Recoveries:   recoveries.NewClient(options),
-		Webhooks:     webhooks.NewClient(options),
-		Repayments:   repayments.NewClient(options),
-		Tasks:        tasks.NewClient(options),
-		Drawdowns:    drawdowns.NewClient(options),
-		options:      options,
-		baseURL:      options.BaseURL,
+		Clients:         clients.NewClient(options),
+		Sandbox:         sandbox.NewClient(options),
+		Accounts:        accounts.NewClient(options),
+		BankConnections: bankconnections.NewClient(options),
+		Collections:     collections.NewClient(options),
+		Documents:       documents.NewClient(options),
+		Investors:       investors.NewClient(options),
+		Installments:    installments.NewClient(options),
+		Loans:           loans.NewClient(options),
+		Partners:        partners.NewClient(options),
+		Recoveries:      recoveries.NewClient(options),
+		Webhooks:        webhooks.NewClient(options),
+		Repayments:      repayments.NewClient(options),
+		Tasks:           tasks.NewClient(options),
+		Drawdowns:       drawdowns.NewClient(options),
+		OnboardingLinks: onboardinglinks.NewClient(options),
+		options:         options,
+		baseURL:         options.BaseURL,
 		caller: internal.NewCaller(
 			&internal.CallerParams{
 				Client:      options.HTTPClient,
